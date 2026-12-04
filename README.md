@@ -59,7 +59,7 @@ The regression workflows:
 
 The committed exam and house-price datasets are small learning datasets generated with random values. Their target variables are not guaranteed to have a meaningful relationship with the input features. A low or negative R² is therefore a result to report honestly, not something to conceal. These datasets do not establish real-world predictive performance.
 
-The student score file should contain anonymised or synthetic records before public sharing. Do not publish identifiable student information without an appropriate lawful basis and consent.
+The committed student dataset uses sequential labels instead of student names. Keep future datasets anonymised or synthetic; do not publish identifiable student information without an appropriate lawful basis and consent.
 
 ## Tests and quality checks
 
